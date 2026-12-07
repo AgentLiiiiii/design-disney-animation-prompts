@@ -1,5 +1,4 @@
 interface:
-  display_name: "迪士尼动画提示词设计师"
-  short_description: "依据参考图与动画十二原则，生成跨主流视频模型的精准动画提示词"
-  default_prompt: "使用 $design-disney-animation-prompts 把我的参考图和动画想法整理成可直接生成视频的精准提示词。"
-
+  display_name: "迪士尼动画设计"
+  short_description: "面向 Seedance 2.5 全能参考模式，依据参考图/视频与动画十二原则，输出官方四段式视频提示词"
+  default_prompt: "使用 $design-disney-animation-prompts，结合我提供的参考图片或视频、情节描述与时长需求，按 Seedance 2.5 官方四段格式（资产参考、情节概括、时间线、全局约束）设计迪士尼动画风格的视频提示词。"
